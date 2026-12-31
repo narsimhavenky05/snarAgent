@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+*.log
+snaragent-result.txt
+snaragent-audit.json

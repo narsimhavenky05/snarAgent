@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>snarAgent — Local automation workspace</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span class="mark">s</span><strong>snarAgent</strong><span class="version">ALPHA 0.1</span></a><nav><span class="local"><span></span> Local execution</span><a href="https://github.com/narsimhavenky05/snarAgent" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">WORKFLOW STUDIO</p><h1>Make repetitive work disappear.</h1><p>Build, review and run auditable automations on your own data. No account, API key or model required.</p></div><div class="privacy"><strong>Private by design</strong><p>Text stays in this browser. No remote calls or automatic changes to your files.</p></div></section>
+<div class="workspace">
+<aside class="panel tools"><h2>Tools</h2><p class="muted">Add independent actions to your workflow.</p><div id="tools"></div></aside>
+<section class="panel main">
+<div class="section-head"><h2>Build workflow</h2><button class="subtle" id="reset" type="button">Reset</button></div>
+<label for="goal">Describe your task</label><div class="goal-row"><input id="goal" maxlength="500" value="clean whitespace then remove duplicate lines" placeholder="e.g. extract links then sort lines"><button id="plan" type="button">Plan</button></div>
+<p class="hint">Rule-based planning for supported commands. No generative AI in this version.</p>
+<div class="section-head"><h3>Execution plan</h3><span id="step-count" class="muted"></span></div><ol id="steps"></ol>
+<label for="input">Input text</label><textarea id="input" maxlength="100000" rows="10" spellcheck="false">  Review project documentation
+Write tests
+Write tests
+  Review project documentation
+
+Prepare release notes</textarea>
+<div class="input-tools"><label class="file-label">Load text file<input id="file" type="file" accept="text/*,.json,.csv,.md,.log"></label><span id="input-count" class="muted"></span></div>
+<div class="approval"><label><input id="approve" type="checkbox"> I reviewed the execution plan.</label><button id="run" type="button" disabled>Run workflow →</button></div>
+<p id="message" role="status" aria-live="polite"></p>
+</section>
+<section class="panel results"><div class="section-head"><h2>Run output</h2><span id="status" class="status">Ready</span></div><pre id="output" tabindex="0">Your result will appear here.</pre><div class="output-actions"><button id="download" class="subtle" disabled>Save result</button><button id="export" class="subtle" disabled>Export audit</button></div><h3>Execution activity</h3><ol id="activity"><li class="muted">No run yet.</li></ol><p class="hint">Audit metadata contains step names, result sizes and timing only.</p></section>
+</div>
+<footer>Open source · Apache 2.0 · <a href="https://github.com/narsimhavenky05/snarAgent/issues">Suggest a tool or report a bug</a></footer>
+</main></body></html>

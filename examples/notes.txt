@@ -1,0 +1,4 @@
+  Review project documentation
+Write tests
+Write tests
+Prepare release notes

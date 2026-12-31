@@ -1,0 +1,11 @@
+{
+  "name": "snaragent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first, auditable workflow agent",
+  "license": "Apache-2.0",
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test", "demo": "node cli.js --goal 'summarize text' --input examples/notes.txt --approve", "start": "node serve.js"},
+  "bin": {"snaragent": "./cli.js"}
+}
